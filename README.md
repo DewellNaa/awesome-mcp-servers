@@ -403,6 +403,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://maven.apache.org/images/maven-logo-black-on-white.png" height="14"/>  [Maven Tools MCP](https://github.com/arvindand/maven-tools-mcp) - Maven Central dependency intelligence for JVM build tools (Maven, Gradle, SBT, Mill) with Context7 integration for documentation support.
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
+- [DewellNaa/nexus-agent](https://github.com/DewellNaa/nexus-agent) - Lightweight, Windows-first multi-CLI agent orchestrator and stdio MCP server (`pydantic` + `httpx` only) featuring Git worktree isolation with merge gates, SQLite crash recovery, HITL approval checkpoints, and SHA-256 hash-chained audit logs.
 <br />
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
